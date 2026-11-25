@@ -21,6 +21,7 @@ dark_theme = "github-dark-default"
 [extra]
 theme = "auto"
 dynamic_note = true
+stylesheets = ["custom.css"]
 
 socials = [
     { name = "github", url = "https://github.com/indeyets", icon = "github" },

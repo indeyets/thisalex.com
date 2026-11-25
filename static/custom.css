@@ -1,0 +1,18 @@
+/* Typography of apollo 1.x: theme 2.0 switched to a smaller proportional font. */
+:root {
+  --text-font: "Jetbrains Mono";
+  --header-font: "Space Grotesk", "Helvetica", sans-serif;
+}
+
+html { font-size: 16px; }
+@media (min-width: 640px) { html { font-size: 16.5px; } }
+@media (min-width: 720px) { html { font-size: 17px; } }
+@media (min-width: 960px) { html { font-size: 18px; } }
+
+h1, h2, h3, h4, h5, h6 { font-family: var(--text-font); }
+
+.post-list .post-header h1,
+.tag-list .post-header h1 {
+  font-family: var(--text-font);
+  font-weight: bold;
+}
