@@ -8,9 +8,9 @@ tags=["llm", "claude-code"]
 
 _I was recently giving masterclasses for colleagues and friends about Claude Code and realized it makes sense to share some tips I show there._
 
-{% note(clickable=false, hidden=false, header="WARNING") %}
+{% <note clickable={false} hidden={false} header="WARNING"> %}
 ⚠️ Target audience: Senior Developers. Coding agent is not a suitable tool for beginners.
-{% end %}
+{% </note> %}
 
 "Computers are good at following instructions, but not at reading your mind." © Donald Knuth
 
@@ -47,9 +47,9 @@ I suggest everyone find a way to take notes about things you find interesting. I
 
 A habit of information hoarding finally pays off 🤪
 
-{% note(clickable=false, hidden=false, header="anticipation") %}
+{% <note clickable={false} hidden={false} header="anticipation"> %}
 _p.s. You probably noticed that I didn't say anything about project-level CLAUDE.md files — that was intentional. I find them to be less useful than most people consider them to be. I guess I should write a separate article about that._
-{% end %}
+{% </note> %}
 
 ---
 
