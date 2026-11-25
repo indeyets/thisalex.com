@@ -150,3 +150,9 @@ del {
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+.donate {
+  padding: 1rem;
+  img { border: 0; float: left; margin-right: 1rem; }
+  a:not(:has(img)) { border-bottom: 2px solid var(--primary-color); }
+}
