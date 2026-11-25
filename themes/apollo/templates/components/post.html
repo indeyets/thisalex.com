@@ -61,6 +61,6 @@
 {% endif %}
 {% endcomponent post.page_header %}
 
-{% component post.site_title(config: map) %}
+{% component post.site_title(config: map) -%}
 {{ config.title | default(value="Home") }}
-{% endcomponent post.site_title %}
+{%- endcomponent post.site_title %}
