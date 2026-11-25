@@ -14,25 +14,29 @@ include_path = true
 include_content = true
 index_format = "elasticlunr_json"
 
-[markdown]
-highlight_code = true
-highlight_theme = "ayu-light"
+[markdown.highlighting]
+style = "class"
+light_theme = "github-light"
+dark_theme = "github-dark"
+error_on_missing_language = true
 
 [extra]
 toc = true
 use_cdn = false
 favicon = "/icon/favicon.png"
-theme = "toggle"              # light, dark, auto, toggle
+theme = "toggle"              # light, dark, auto, toggle, toggle-auto
 fancy_code = true
 dynamic_note = true           # a note that can be toggled
 mathjax = true
-mathjax_dollar_inline_enable = true
 repo_url = "https://github.com/not-matthias/apollo/tree/main/content/"
+
+fediverse = false    # author attribution
+fediverse_creator = ""    # e.g. @user@instance
 
 menu = [
     { name = "/posts", url = "/posts", weight = 1 },
     { name = "/projects", url = "/projects", weight = 2 },
-    { name = "/about", url = "/about", weight = 3 },
+    { name = "/talks", url = "/talks", weight = 3 },
     { name = "/tags", url = "/tags", weight = 4 },
 ]
 
@@ -41,7 +45,13 @@ socials = [
     { name = "github", url = "https://github.com/not-matthias/", icon = "github" },
 ]
 
-custom_css = []
+stylesheets = [
+    # "custom.css"    # at /static/custom.css
+]
+
+[extra.taxonomies]
+sort_by = "page_count"         # e.g. name, page_count
+reverse = true
 
 [extra.analytics]
 enabled = false
@@ -53,3 +63,6 @@ host = "example.com" # default= goatcounter.com
 [extra.analytics.umami]
 website_id = "43929cd1-1e83...."
 host_url = "https://stats.mywebsite.com" # default: https://api-gateway.umami.dev/
+
+[extra.analytics.google]
+tracking_id = "G-XXXXXXXXXX"  # Your Google Analytics tracking ID
